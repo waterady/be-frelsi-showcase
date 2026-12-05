@@ -4,6 +4,8 @@ A workspace for collaborating with multiple AI assistants.
 
 **[Watch the demo — 78 seconds, English captions, no audio](Be-Frelsi-preview.mp4)**
 
+On the video file page, choose **View raw** to download the MP4 and watch it in your video player.
+
 ## About the project
 
 I’m an independent developer in Taiwan building Be and Frelsi with AI collaborators.
